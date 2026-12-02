@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:50:38.187Z",
+  "generated_at": "2026-12-02T03:01:08.749Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -144,6 +144,19 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-02T01:50:37.217Z",
       "last_pushed_at": "2026-12-02T01:50:37.217Z"
+    },
+    "intuition:how-wrong": {
+      "kind": "intuition",
+      "id": "how-wrong",
+      "title": "How wrong is the forecast?",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/how-wrong",
+      "path": "intuition/how-wrong-how-wrong-is-the-forecast",
+      "first_solved_at": "2026-12-02T03:01:07.819Z",
+      "last_pushed_at": "2026-12-02T03:01:07.819Z",
+      "language": "python",
+      "lines": 3
     }
   }
 }
