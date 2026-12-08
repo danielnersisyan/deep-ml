@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:28:18.771Z",
+  "generated_at": "2026-12-08T23:21:15.848Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -192,6 +192,19 @@
       "path": "math/0013-solving-linear-systems",
       "first_solved_at": "2026-12-08T22:28:18.052Z",
       "last_pushed_at": "2026-12-08T22:28:18.052Z"
+    },
+    "intuition:line-of-best-fit": {
+      "kind": "intuition",
+      "id": "line-of-best-fit",
+      "title": "Through the cloud",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/line-of-best-fit",
+      "path": "intuition/line-of-best-fit-through-the-cloud",
+      "first_solved_at": "2026-12-08T23:21:15.060Z",
+      "last_pushed_at": "2026-12-08T23:21:15.060Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
