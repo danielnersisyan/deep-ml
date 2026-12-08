@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:33:38.324Z",
+  "generated_at": "2026-12-08T23:44:43.330Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -229,6 +229,19 @@
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-12-08T23:33:36.791Z",
       "last_pushed_at": "2026-12-08T23:33:36.791Z"
+    },
+    "intuition:stacking-straight-lines": {
+      "kind": "intuition",
+      "id": "stacking-straight-lines",
+      "title": "Stacking straight lines",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/stacking-straight-lines",
+      "path": "intuition/stacking-straight-lines-stacking-straight-lines",
+      "first_solved_at": "2026-12-08T23:44:42.333Z",
+      "last_pushed_at": "2026-12-08T23:44:42.333Z",
+      "language": "python",
+      "lines": 5
     }
   }
 }
